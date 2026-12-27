@@ -26,7 +26,6 @@ const schema = z.object({
         const birthdate = new Date(value);
         const today = new Date();
         let ageDifference = today.getFullYear() - birthdate.getFullYear();
-        // console.log(ageDifference);
         if (birthdate.getMonth() > today.getMonth()) {
           ageDifference--;
         }
